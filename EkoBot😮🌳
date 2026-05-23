@@ -1,0 +1,35 @@
+import telebot
+
+bot = telebot.TeleBot("8442371472:AAGfzcA822mLxkAOzA9PnneOV_0DtggdBbI")
+
+@bot.message_handler(commands=['start'])
+def send_welcome(message):
+    bot.reply_to(message, f'Привет {message.from_user.first_name}! Я - ЭкоБот, и я здесь, чтобы помочь тебе узнать больше о природе и как мы можем ее защитить!')
+
+@bot.message_handler(commands=['ekofact1'])
+def send_welcome(message):
+    bot.reply_to(message, f'В год срубается 15 миллиардов деревьев!')
+
+@bot.message_handler(commands=['ekofact2'])
+def send_welcome(message):
+    bot.reply_to(message, f'Пластик разлагается от 100 до 1000 лет!')
+
+@bot.message_handler(commands=['ekofact3'])
+def send_welcome(message):
+    bot.reply_to(message, f'Каждый год в океан попадает от 8 до 13 миллионов тонн пластика!')    
+
+@bot.message_handler(commands=['ekohelp1'])
+def send_welcome(message):
+    bot.reply_to(message, f'Чтобы помочь природе, вы можете сдавать бутылки на переработку')    
+
+@bot.message_handler(commands=['ekohelp2'])
+def send_welcome(message):
+    bot.reply_to(message, f'Чтобы помочь природе, вы можете использовать многоразовые сумки вместо пластиковых')    
+
+@bot.message_handler(commands=['ekohelp3'])
+def send_welcome(message):
+    bot.reply_to(message, f'Чтобы помочь природе, вы можете садить деревья в своем дворе или участвовать в акциях по посадке деревьев')    
+
+
+
+bot.polling()
